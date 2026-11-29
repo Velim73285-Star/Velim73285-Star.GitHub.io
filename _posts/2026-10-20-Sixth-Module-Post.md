@@ -290,6 +290,59 @@ d)Researchers and organizations must remain accountable for how survey data are 
 
 Together, these cases illustrate why ethical survey practice is essential for maintaining public trust, producing reliable knowledge, and protecting individuals from misuse of their personal information.
 
+#### 2.6 Unit 6: Formative Test on Statistics
+Completion requirements
+
+1.Find the median of these two datasets and write the rationale behind the solution.
+   
+a) 5, 7, 9, 12, 15, 15, 34, 56.
+
+b) 10, 20, 30, 40, 56, 90, 90.
+
+Answer:
+
+a) Media is 13.5
+
+Since the dataset contains an even number of observations (8), there is no single middle value. Therefore, the median is calculated by averaging the two central values (12 and 15), giving a median of 13.5.
+
+b) Media is 40
+
+Since the dataset contains an odd number of observations (7), there is one value exactly in the center of the ordered data. The 4th value, 40, has three values below it and three values above it, making it the median.
+
+2.Now calculate the mean of both and explain the difference.
+   
+a) Mean is 19.13
+
+b) Meas is 48
+
+Both datasets are positively skewed (right skewed) because in both datasets the mean > median. This indicates that a few relatively large values on the right side of the distribution are pulling the mean upward. The median remains closer to the center of the majority of observations and is therefore more resistant to the influence of these large values.
+
+3.Evaluate the two results. What can you say in terms of the information you gather from the two measures?
+   
+The two measures together suggest that neither dataset is perfectly symmetrical. The higher mean compared to the median in both cases reveals the presence of larger values that pull the average upward. Therefore, if the objective is to describe the typical value, the median is preferred. If the objective is to describe the overall average level of all observations, the mean is more appropriate. Using both measures allows us to identify skewness and gain a more complete understanding of the distribution of the data.
+
+4.Now calculate range, variance and standard deviation of both.
+
+Dataset 1
+
+Range = 51
+
+Variance = 302.13
+
+Standard deviation = 17.38
+
+Dataset 2
+
+Range = 80
+
+Variance = 1 034.67
+
+Standard deviation = 32.17
+
+5.Why the standard deviation is the most commonly used measure of variation?
+
+The standard deviation is the most commonly used measure of variation because it provides a meaningful and mathematically useful measure of how far observations typically deviate from the mean.
+
 ### 3. What exactly have I learnt from this module?
 To be populated
 
