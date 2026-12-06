@@ -378,6 +378,10 @@ Deckard, N. (2023). Generative AI and Governance/Ethical Challenges.
 
 Goodman, B. and Flaxman, S. (2017). European Union regulations on algorithmic decision-making and a “right to explanation”. AI Magazine, 38(3), 50–57.
 
+![Boxplot of income](https://raw.githubusercontent.com/Velim73285-Star/Velim73285-Star.GitHub.io/main/assets/images/banners/Comparison_Table.PNG)
+
+
+
 ### 3. What exactly have I learnt from this module?
 To be populated
 
