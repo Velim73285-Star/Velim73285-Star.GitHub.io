@@ -378,9 +378,47 @@ Deckard, N. (2023). Generative AI and Governance/Ethical Challenges.
 
 Goodman, B. and Flaxman, S. (2017). European Union regulations on algorithmic decision-making and a “right to explanation”. AI Magazine, 38(3), 50–57.
 
-![Boxplot of income](https://raw.githubusercontent.com/Velim73285-Star/Velim73285-Star.GitHub.io/main/assets/images/banners/Comparison_Table.PNG)
+Interpreting Charts  
 
+![Boxplot of income](https://raw.githubusercontent.com/Velim73285-Star/Velim73285-Star.GitHub.io/main/assets/images/banners/Scatterplots.PNG)
 
+1.How would you interpret the phenomenon you see in them?
+
+Scatterplot (a):
+
+•	The points form an upward trend from the bottom left to the top right.
+
+•	As the value of X increases, the value of Y also tends to increase.
+
+•	This suggests a positive relationship (positive association) between the two variables.
+
+Scatterplot (b):
+
+•	The points are scattered randomly across the graph.
+
+•	There is no clear upward or downward pattern.
+
+•	Changes in X do not appear to be associated with predictable changes in Y.
+
+•	This suggests no apparent relationship between the variables.
+
+2.Is it the same kind of relationship?
+   
+No, they are not the same.
+
+•	Graph (a) shows a positive linear relationship, where the variables move in the same direction.
+
+•	Graph (b) shows no clear relationship or association between the variables.
+
+Therefore, the nature of the relationship differs significantly between the two scatterplots.
+
+3.Is there one graph where you can detect any form of correlation?
+   
+Yes.
+
+•	Graph (a) shows a positive correlation because the points generally follow an upward trend. The closer the points are to an imaginary straight line, the stronger the correlation. In this graph, the correlation appears to be moderately strong to strong positive correlation.
+
+Graph (b) shows little to no correlation because there is no visible pattern or trend among the points
 
 ### 3. What exactly have I learnt from this module?
 To be populated
